@@ -109,7 +109,7 @@ export class AdminHomeComponent implements OnInit, AfterViewInit {
   }
 
   loadAllMonthlyStatistics(): void {
-    const headers = this.getHeaders(); // Lấy header một lần dùng cho vòng lặp
+    const headers = this.getHeaders(); 
 
     for (let month = 1; month <= 12; month++) {
       this.http

@@ -38,7 +38,6 @@
   border-color: #3b82f6;
 }
 
-/* Style cho sách đã trả */
 .book-item.is-returned {
   background-color: #f8fafc;
   border-color: #f1f5f9;
